@@ -1,6 +1,6 @@
 import math
 
-# 1. Airframe & Wing Aerodynamics (Canonical Specs)
+# 796cc Suzuki Alto F8-Series Powertrain & Airframe & Wing Aerodynamics (Canonical Specs)
 mtow_kg = 210.0
 weight_n = mtow_kg * 9.81
 wing_area_m2 = 8.92       # 24 ft span x 4.0 ft chord (96 sq ft)
