@@ -23,3 +23,13 @@ Building a full-scale experimental ultralight testbed on a student budget requir
 
 ### Safety & Regulatory Protocol
 All structural fabrication uses eye, ear, and hand protection. Temporary U-bolts and gusset plates are strictly restricted to dry spatial alignment; full Argon back-purged TIG welding and Nyloc self-locking fasteners are mandatory before any dynamic engine run. All static thrust trials are conducted outdoors with wheel chocks and steel ground tethers.
+
+### Simulation Telemetry & Hand-Drawn Design Gallery
+
+| PSRU Torque & Climb Rate Simulation | Aerodynamics & Axle Stress Solver |
+| :---: | :---: |
+| ![PSRU Climb Sim](media/sim-flight.png) | ![Structural Sim](media/sim-struct.png) |
+
+| Ultralight Airframe Side & Top Planform Sketch | Front-View Strut & Landing Gear Geometry Sketch |
+| :---: | :---: |
+| ![Planform Sketch](media/sketch-planform.jpeg) | ![Front Sketch](media/sketch-front.jpeg) |
