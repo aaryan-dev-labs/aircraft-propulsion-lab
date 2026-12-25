@@ -33,3 +33,13 @@ All structural fabrication uses eye, ear, and hand protection. Temporary U-bolts
 | Ultralight Airframe Side & Top Planform Sketch | Front-View Strut & Landing Gear Geometry Sketch |
 | :---: | :---: |
 | ![Planform Sketch](media/sketch-planform.jpeg) | ![Front Sketch](media/sketch-front.jpeg) |
+
+### Simulation Telemetry & Hand-Drawn Design Gallery
+
+| PSRU Torque & Climb Rate Simulation | Aerodynamics & Axle Stress Solver |
+| :---: | :---: |
+| ![PSRU Climb Sim](media/sim-flight.png) | ![Structural Sim](media/sim-struct.png) |
+
+| Ultralight Airframe Side & Top Planform Sketch | Front-View Strut & Landing Gear Geometry Sketch |
+| :---: | :---: |
+| ![Planform Sketch](media/sketch-planform.jpeg) | ![Front Sketch](media/sketch-front.jpeg) |
